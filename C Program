@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int add(int a, int b);  // Function declaration
+
+int main() {
+    int x = 5, y = 10;
+    int result = add(x, y);   // Function call
+
+    printf("Result = %d", result);
+    return 0;
+}
+
+int add(int a, int b) {       // Function definition
+    return a + b;
+}
